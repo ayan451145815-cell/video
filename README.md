@@ -15,3 +15,6 @@ Run from the repository root with the original media and review proxy in place. 
 4. V4 uses `bash mix4.sh` after V2 and V3.
 
 See docs/production.md for proxy preparation and transcription. The original camera recording and two references are in raw/. ref.mp4 is HKPB4515.MP4. words.json is the working transcript. Verify the closing line before publishing. All media and transcripts are personal project materials.
+
+### Download all media
+Install Git LFS before cloning. Run `git lfs install`, then `git clone https://github.com/ayan451145815-cell/video.git`. In an existing checkout run `git lfs pull` and `git lfs fsck`. Check the full working files with `sha256sum -c SHA256SUMS`.
