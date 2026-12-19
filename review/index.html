@@ -1,0 +1,7 @@
+<meta charset=utf-8><meta name=viewport content="width=device-width, initial-scale=1"><title>Take 04 • Review</title>
+<style>body{font:16px system-ui;background:#f1f4fa;color:#12182b;text-align:center;margin:3vh auto}video{height:min(67vh,140vw);border-radius:18px;background:#111;display:block;margin:16px auto}button,a{cursor:pointer;font:600 15px system-ui;padding:10px 18px;border:none;border-radius:22px;color:#214edb;background:white;text-decoration:none}button.on{background:#214edb;color:white}small{letter-spacing:3px;color:#3452c1}</style>
+<small>PRIVATE REVIEW　 /　 04</small><h2>IMG_3092</h2>
+<button onclick="swap(this,'original')">Original</button> <button class=on onclick="swap(this,'edit4')">Edit 04</button>
+<video playsinline controls id=v src=edit4.mp4></video>
+<a href=edit4.mp4 download>Download MP4 ↓</a> <a href=project4.zip download>Project ↓</a>
+<script>function swap(b,n){if(b.className=='on')return;let t=Math.max(0,v.currentTime+(n=='original'?1.043333:-1.043333)),p=!v.paused;document.querySelector('.on').className='';b.className='on';v.src=n+'.mp4';v.onloadedmetadata=()=>{v.currentTime=t;if(p)v.play()}}</script>

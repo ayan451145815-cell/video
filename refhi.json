@@ -1,0 +1,380 @@
+[
+  {
+    "start": 0.0,
+    "end": 0.68,
+    "word": " Okay,",
+    "probability": 0.036841925233602524
+  },
+  {
+    "start": 1.0,
+    "end": 1.66,
+    "word": " think",
+    "probability": 0.5517146587371826
+  },
+  {
+    "start": 1.66,
+    "end": 2.02,
+    "word": " fast",
+    "probability": 0.7428900599479675
+  },
+  {
+    "start": 2.02,
+    "end": 2.4,
+    "word": " in",
+    "probability": 0.7801591753959656
+  },
+  {
+    "start": 2.4,
+    "end": 2.56,
+    "word": " just",
+    "probability": 0.9489380121231079
+  },
+  {
+    "start": 2.56,
+    "end": 2.86,
+    "word": " 3",
+    "probability": 0.5471212267875671
+  },
+  {
+    "start": 2.86,
+    "end": 3.18,
+    "word": " seconds.",
+    "probability": 0.9846602082252502
+  },
+  {
+    "start": 3.98,
+    "end": 4.22,
+    "word": " तुम",
+    "probability": 0.856438958644867
+  },
+  {
+    "start": 4.22,
+    "end": 4.42,
+    "word": " उन",
+    "probability": 0.8153669436772665
+  },
+  {
+    "start": 4.42,
+    "end": 4.72,
+    "word": " तीन",
+    "probability": 0.7765530198812485
+  },
+  {
+    "start": 4.72,
+    "end": 5.0,
+    "word": " लोगो",
+    "probability": 0.8331919759511948
+  },
+  {
+    "start": 5.0,
+    "end": 5.1,
+    "word": " के",
+    "probability": 0.7146833539009094
+  },
+  {
+    "start": 5.1,
+    "end": 5.32,
+    "word": " बारे",
+    "probability": 0.8666558146476746
+  },
+  {
+    "start": 5.32,
+    "end": 5.4,
+    "word": " में",
+    "probability": 0.778627336025238
+  },
+  {
+    "start": 5.4,
+    "end": 5.54,
+    "word": " सू�",
+    "probability": 0.6374335139989853
+  },
+  {
+    "start": 5.54,
+    "end": 5.54,
+    "word": " fle",
+    "probability": 2.3704431441728957e-05
+  },
+  {
+    "start": 5.54,
+    "end": 5.54,
+    "word": " oqe",
+    "probability": 0.08508599002379924
+  },
+  {
+    "start": 5.54,
+    "end": 5.54,
+    "word": " baare",
+    "probability": 0.7991615235805511
+  },
+  {
+    "start": 5.54,
+    "end": 5.54,
+    "word": " mein",
+    "probability": 0.3749068081378937
+  },
+  {
+    "start": 5.54,
+    "end": 5.66,
+    "word": " soche",
+    "probability": 0.1550627164542675
+  },
+  {
+    "start": 5.66,
+    "end": 6.22,
+    "word": " ।",
+    "probability": 0.5095359669066966
+  },
+  {
+    "start": 6.22,
+    "end": 6.5,
+    "word": " जई",
+    "probability": 0.4170704707503319
+  },
+  {
+    "start": 6.5,
+    "end": 6.78,
+    "word": " तुम",
+    "probability": 0.8020992845296859
+  },
+  {
+    "start": 6.78,
+    "end": 6.96,
+    "word": " सुभ",
+    "probability": 0.5784529015421868
+  },
+  {
+    "start": 6.96,
+    "end": 7.06,
+    "word": " षवे",
+    "probability": 0.1436992347240448
+  },
+  {
+    "start": 7.06,
+    "end": 7.28,
+    "word": " जधा",
+    "probability": 0.5067877946421504
+  },
+  {
+    "start": 7.28,
+    "end": 7.54,
+    "word": " पैर",
+    "probability": 0.6180728301405907
+  },
+  {
+    "start": 7.54,
+    "end": 7.86,
+    "word": " करते",
+    "probability": 0.9283640682697296
+  },
+  {
+    "start": 7.86,
+    "end": 8.08,
+    "word": " ही।",
+    "probability": 0.5049912923714146
+  },
+  {
+    "start": 8.08,
+    "end": 8.26,
+    "word": " Aron",
+    "probability": 0.003893869808962336
+  },
+  {
+    "start": 8.26,
+    "end": 8.26,
+    "word": " thii",
+    "probability": 0.02783452859148383
+  },
+  {
+    "start": 8.26,
+    "end": 8.26,
+    "word": " sinha",
+    "probability": 0.002594966092146933
+  },
+  {
+    "start": 8.26,
+    "end": 8.26,
+    "word": " geschrieben",
+    "probability": 1.0902389391276301e-07
+  },
+  {
+    "start": 8.26,
+    "end": 8.26,
+    "word": " root",
+    "probability": 0.00021798523084726185
+  },
+  {
+    "start": 8.26,
+    "end": 8.26,
+    "word": " of",
+    "probability": 0.08839543163776398
+  },
+  {
+    "start": 8.26,
+    "end": 8.26,
+    "word": " Derogative",
+    "probability": 0.02208084424152427
+  },
+  {
+    "start": 8.26,
+    "end": 8.42,
+    "word": " dialogues",
+    "probability": 0.00012201802746858448
+  },
+  {
+    "start": 8.95,
+    "end": 9.22,
+    "word": " वान",
+    "probability": 0.2255067282821983
+  },
+  {
+    "start": 9.22,
+    "end": 9.8,
+    "word": " 2",
+    "probability": 0.0010165898129343987
+  },
+  {
+    "start": 9.8,
+    "end": 11.28,
+    "word": " Thru",
+    "probability": 0.004407114582136273
+  },
+  {
+    "start": 11.82,
+    "end": 12.1,
+    "word": " तुम",
+    "probability": 0.646260214765789
+  },
+  {
+    "start": 12.1,
+    "end": 12.1,
+    "word": " vin",
+    "probability": 1.3903870694775833e-06
+  },
+  {
+    "start": 12.1,
+    "end": 12.1,
+    "word": " hree",
+    "probability": 0.013581367617007345
+  },
+  {
+    "start": 12.780000000000001,
+    "end": 13.12,
+    "word": " जब",
+    "probability": 0.24774277163669467
+  },
+  {
+    "start": 13.12,
+    "end": 13.24,
+    "word": " में",
+    "probability": 0.5408375586072603
+  },
+  {
+    "start": 13.24,
+    "end": 13.36,
+    "word": " भी",
+    "probability": 0.5076512477050225
+  },
+  {
+    "start": 13.36,
+    "end": 13.52,
+    "word": " आश",
+    "probability": 0.3187388088554144
+  },
+  {
+    "start": 13.52,
+    "end": 15.04,
+    "word": " प्दे�",
+    "probability": 0.15510553494095802
+  },
+  {
+    "start": 15.04,
+    "end": 15.04,
+    "word": " email",
+    "probability": 3.555105286068283e-05
+  },
+  {
+    "start": 15.04,
+    "end": 15.5,
+    "word": " तुम",
+    "probability": 0.6909773566760122
+  },
+  {
+    "start": 15.5,
+    "end": 15.98,
+    "word": " हपनी",
+    "probability": 0.37836618879809975
+  },
+  {
+    "start": 15.98,
+    "end": 16.22,
+    "word": " बारे",
+    "probability": 0.9149025678634644
+  },
+  {
+    "start": 16.22,
+    "end": 16.32,
+    "word": " में",
+    "probability": 0.94696444272995
+  },
+  {
+    "start": 16.32,
+    "end": 16.5,
+    "word": " नहीं",
+    "probability": 0.9423007369041443
+  },
+  {
+    "start": 16.5,
+    "end": 16.62,
+    "word": " जब",
+    "probability": 0.35963432118296623
+  },
+  {
+    "start": 16.62,
+    "end": 16.74,
+    "word": " rayme",
+    "probability": 0.06689848092355533
+  },
+  {
+    "start": 16.74,
+    "end": 16.74,
+    "word": " baare",
+    "probability": 0.43194118002429605
+  },
+  {
+    "start": 16.74,
+    "end": 16.74,
+    "word": " main",
+    "probability": 0.1266343742609024
+  },
+  {
+    "start": 16.74,
+    "end": 16.74,
+    "word": " mo",
+    "probability": 0.0004928593407385051
+  },
+  {
+    "start": 16.74,
+    "end": 16.74,
+    "word": " pools",
+    "probability": 2.53302482633444e-06
+  },
+  {
+    "start": 16.74,
+    "end": 17.38,
+    "word": " फ",
+    "probability": 0.0026514901546761394
+  },
+  {
+    "start": 17.38,
+    "end": 17.64,
+    "word": " anatomy",
+    "probability": 1.7414982721675187e-05
+  },
+  {
+    "start": 23.9,
+    "end": 24.44,
+    "word": " विनुusing",
+    "probability": 0.1227738676550741
+  }
+]

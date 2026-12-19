@@ -1,0 +1,32 @@
+[
+  {
+    "start": 0.0,
+    "end": 0.32,
+    "word": " I",
+    "probability": 0.13721194863319397
+  },
+  {
+    "start": 0.32,
+    "end": 0.44,
+    "word": " didn't",
+    "probability": 0.5535357855260372
+  },
+  {
+    "start": 0.44,
+    "end": 0.66,
+    "word": " think",
+    "probability": 0.7755792140960693
+  },
+  {
+    "start": 0.66,
+    "end": 0.74,
+    "word": " about",
+    "probability": 0.6583690643310547
+  },
+  {
+    "start": 0.74,
+    "end": 0.74,
+    "word": " that.",
+    "probability": 0.30518490076065063
+  }
+]

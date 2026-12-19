@@ -1,0 +1,17 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,DejaVu Sans,90,&H00FFFFFF,&HFFFFFF,&H800E0710,&H80000000,-1,0,0,0,100,100,0,0,1,2,3,5,0,0,0,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:01.20,0:00:03.10,Default,,0,0,0,,{\fad(150,180)\move(570,320,570,292,0,280)\fnLiberation Serif\i1}just {\i0\fs128}3{\fs72} SEC
+Dialogue: 0,0:00:04.28,0:00:05.91,Default,,0,0,0,,{\fad(140,180)\pos(546,280)\fnLiberation Serif}Think of {\i1}three
+Dialogue: 0,0:00:06.36,0:00:07.50,Default,,0,0,0,,{\pos(540,273)\fs180\fscx75\fscy75\t(0,140,\fscx100\fscy100)}1
+Dialogue: 0,0:00:07.50,0:00:08.53,Default,,0,0,0,,{\pos(540,273)\fs180\fscx75\fscy75\t(0,140,\fscx100\fscy100)}2
+Dialogue: 0,0:00:08.53,0:00:09.37,Default,,0,0,0,,{\pos(540,273)\fs180\fscx75\fscy75\t(0,140,\fscx100\fscy100)\fad(0,100)}3
+Dialogue: 0,0:00:10.28,0:00:12.14,Default,,0,0,0,,{\fad(140,140)\pos(540,274)\fs72}LET ME GUESS
+Dialogue: 0,0:00:13.70,0:00:20.00,Default,,0,0,0,,{\fad(450,630)\pos(461,901)\bord0\shad0\fs102}DON'T {\fnLiberation Serif\b0\i1\fs113}forget
+Dialogue: 0,0:00:13.90,0:00:20.00,Default,,0,0,0,,{\fad(450,630)\pos(619,997)\bord0\shad0\fnLiberation Serif\fs125}yourself...!

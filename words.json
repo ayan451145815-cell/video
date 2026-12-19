@@ -1,0 +1,240 @@
+[
+  {
+    "word": "جی",
+    "start": 1.15,
+    "end": 1.31
+  },
+  {
+    "word": "تو",
+    "start": 1.31,
+    "end": 1.4
+  },
+  {
+    "start": 1.4,
+    "end": 1.8,
+    "word": "guys",
+    "probability": 0.6461990922689438
+  },
+  {
+    "start": 1.8,
+    "end": 2.48,
+    "word": "ابھی",
+    "probability": 0.7304759919643402
+  },
+  {
+    "start": 2.48,
+    "end": 2.64,
+    "word": "اسی",
+    "probability": 0.824891984462738
+  },
+  {
+    "start": 2.64,
+    "end": 2.84,
+    "word": "وقت",
+    "probability": 0.9248389601707458
+  },
+  {
+    "start": 2.84,
+    "end": 3.1,
+    "word": "3",
+    "probability": 0.5909789204597473
+  },
+  {
+    "start": 3.1,
+    "end": 3.42,
+    "word": "seconds",
+    "probability": 0.8156968752543131
+  },
+  {
+    "start": 3.42,
+    "end": 3.54,
+    "word": "کے",
+    "probability": 0.534236490726471
+  },
+  {
+    "start": 3.54,
+    "end": 3.74,
+    "word": "اندر",
+    "probability": 0.9441829522450765
+  },
+  {
+    "start": 3.74,
+    "end": 4.02,
+    "word": "اندر",
+    "probability": 0.9814479549725851
+  },
+  {
+    "start": 4.02,
+    "end": 4.22,
+    "word": "آپ",
+    "probability": 0.9844905734062195
+  },
+  {
+    "start": 4.22,
+    "end": 4.62,
+    "word": "اپنے",
+    "probability": 0.9702400416135788
+  },
+  {
+    "start": 4.62,
+    "end": 4.84,
+    "word": "سب",
+    "probability": 0.8561362326145172
+  },
+  {
+    "start": 4.84,
+    "end": 5.02,
+    "word": "سے",
+    "probability": 0.9484969973564148
+  },
+  {
+    "start": 5.02,
+    "end": 5.42,
+    "word": "favourite",
+    "probability": 0.4241151250898838
+  },
+  {
+    "start": 5.42,
+    "end": 5.7,
+    "word": "3",
+    "probability": 0.6751465201377869
+  },
+  {
+    "start": 5.7,
+    "end": 6.02,
+    "word": "لوگوں",
+    "probability": 0.9582665959993998
+  },
+  {
+    "start": 6.02,
+    "end": 6.1,
+    "word": "کے",
+    "probability": 0.9800715446472168
+  },
+  {
+    "start": 6.1,
+    "end": 6.34,
+    "word": "بارے",
+    "probability": 0.9518560965855917
+  },
+  {
+    "start": 6.34,
+    "end": 6.38,
+    "word": "میں",
+    "probability": 0.9645344018936157
+  },
+  {
+    "start": 6.38,
+    "end": 6.7,
+    "word": "سوچے",
+    "probability": 0.7443058341741562
+  },
+  {
+    "start": 6.7,
+    "end": 7.18,
+    "word": "ہیں",
+    "probability": 0.7893562912940979
+  },
+  {
+    "start": 7.4,
+    "end": 7.68,
+    "word": "ایک",
+    "probability": 0.6547202914953232
+  },
+  {
+    "start": 8.54,
+    "end": 9.1,
+    "word": "دو",
+    "probability": 0.6557372063398361
+  },
+  {
+    "start": 9.56,
+    "end": 10.06,
+    "word": "تین",
+    "probability": 0.7868858277797699
+  },
+  {
+    "start": 10.54,
+    "end": 11.36,
+    "word": "اب",
+    "probability": 0.9374420046806335
+  },
+  {
+    "start": 11.36,
+    "end": 11.52,
+    "word": "آپ",
+    "probability": 0.9903489351272583
+  },
+  {
+    "start": 11.52,
+    "end": 11.8,
+    "word": "مجھے",
+    "probability": 0.911252036690712
+  },
+  {
+    "start": 11.8,
+    "end": 12.14,
+    "word": "سچ",
+    "probability": 0.5662954449653625
+  },
+  {
+    "start": 12.14,
+    "end": 12.36,
+    "word": "سچ",
+    "probability": 0.8093367516994476
+  },
+  {
+    "start": 12.36,
+    "end": 12.8,
+    "word": "بتائیں",
+    "probability": 0.6458216831088066
+  },
+  {
+    "start": 12.8,
+    "end": 13.4,
+    "word": "کہ",
+    "probability": 0.7359005808830261
+  },
+  {
+    "start": 13.4,
+    "end": 13.7,
+    "word": "اپنے",
+    "probability": 0.9661068171262741,
+    "review": true
+  },
+  {
+    "start": 13.7,
+    "end": 13.94,
+    "word": "بارے",
+    "probability": 0.9820695718129476,
+    "review": true
+  },
+  {
+    "start": 13.94,
+    "end": 14.0,
+    "word": "میں",
+    "probability": 0.9806252717971802,
+    "review": true
+  },
+  {
+    "start": 14.0,
+    "end": 14.08,
+    "word": "نہیں",
+    "probability": 0.8878526091575623,
+    "review": true
+  },
+  {
+    "start": 14.08,
+    "end": 14.2,
+    "word": "نہ",
+    "probability": 0.36289358139038086,
+    "review": true
+  },
+  {
+    "start": 14.2,
+    "end": 14.5,
+    "word": "سوچا",
+    "probability": 0.9773474186658859,
+    "review": true
+  }
+]
